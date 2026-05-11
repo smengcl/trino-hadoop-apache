@@ -8,13 +8,13 @@
         <version>7</version>
     </parent>
 
-    <groupId>io.trino.hadoop</groupId>
+    <groupId>io.github.smengcl</groupId>
     <artifactId>hadoop-apache</artifactId>
     <version>3.3.6-1</version>
 
     <name>hadoop-apache</name>
     <description>Shaded version of Apache Hadoop for Trino</description>
-    <url>https://github.com/trinodb/trino-hadoop-apache</url>
+    <url>https://github.com/smengcl/trino-hadoop-apache</url>
 
     <inceptionYear>2013</inceptionYear>
 
@@ -27,13 +27,18 @@
     </licenses>
 
     <developers>
-        <!-- see original projects for developer information -->
+        <developer>
+            <id>smengcl</id>
+            <name>Siyao Meng</name>
+            <email>50227127+smengcl@users.noreply.github.com</email>
+            <url>https://github.com/smengcl</url>
+        </developer>
     </developers>
 
     <scm>
-        <connection>scm:git:git://github.com/trinodb/trino-hadoop-apache.git</connection>
-        <developerConnection>scm:git:git://github.com/trinodb/trino-hadoop-apache.git</developerConnection>
-        <url>https://github.com/trinodb/trino-hadoop-apache</url>
+        <connection>scm:git:https://github.com/smengcl/trino-hadoop-apache.git</connection>
+        <developerConnection>scm:git:https://github.com/smengcl/trino-hadoop-apache.git</developerConnection>
+        <url>https://github.com/smengcl/trino-hadoop-apache</url>
         <tag>3.3.6-1</tag>
     </scm>
 
