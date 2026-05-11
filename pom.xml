@@ -10,7 +10,7 @@
 
     <groupId>io.trino.hadoop</groupId>
     <artifactId>hadoop-apache</artifactId>
-    <version>3.3.5-4-SNAPSHOT</version>
+    <version>3.3.6-1</version>
 
     <name>hadoop-apache</name>
     <description>Shaded version of Apache Hadoop for Trino</description>
@@ -34,7 +34,7 @@
         <connection>scm:git:git://github.com/trinodb/trino-hadoop-apache.git</connection>
         <developerConnection>scm:git:git://github.com/trinodb/trino-hadoop-apache.git</developerConnection>
         <url>https://github.com/trinodb/trino-hadoop-apache</url>
-        <tag>HEAD</tag>
+        <tag>3.3.6-1</tag>
     </scm>
 
     <properties>
@@ -42,7 +42,8 @@
         <project.build.targetJdk>21</project.build.targetJdk>
         <shadeBase>io.trino.hadoop.\$internal</shadeBase>
         <dep.slf4j.version>1.7.36</dep.slf4j.version>
-        <dep.hadoop.version>3.3.5</dep.hadoop.version>
+        <dep.hadoop.version>3.3.6</dep.hadoop.version>
+        <skipPublishing>false</skipPublishing>
     </properties>
 
     <dependencies>
@@ -407,6 +408,19 @@
                 <version>1.6</version>
                 <configuration>
                     <useAgent>true</useAgent>
+                </configuration>
+            </plugin>
+
+            <plugin>
+                <groupId>org.sonatype.central</groupId>
+                <artifactId>central-publishing-maven-plugin</artifactId>
+                <version>0.10.0</version>
+                <extensions>true</extensions>
+                <configuration>
+                    <publishingServerId>central</publishingServerId>
+                    <autoPublish>true</autoPublish>
+                    <waitUntil>published</waitUntil>
+                    <skipPublishing>${skipPublishing}</skipPublishing>
                 </configuration>
             </plugin>
 
