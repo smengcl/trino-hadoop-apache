@@ -10,7 +10,7 @@
 
     <groupId>io.github.smengcl</groupId>
     <artifactId>hadoop-apache</artifactId>
-    <version>3.3.6-1</version>
+    <version>3.3.6-2</version>
 
     <name>hadoop-apache</name>
     <description>Shaded version of Apache Hadoop for Trino</description>
@@ -39,7 +39,7 @@
         <connection>scm:git:https://github.com/smengcl/trino-hadoop-apache.git</connection>
         <developerConnection>scm:git:https://github.com/smengcl/trino-hadoop-apache.git</developerConnection>
         <url>https://github.com/smengcl/trino-hadoop-apache</url>
-        <tag>3.3.6-1</tag>
+        <tag>3.3.6-2</tag>
     </scm>
 
     <properties>
@@ -510,6 +510,10 @@
                                 <relocation>
                                     <pattern>com.fasterxml.jackson</pattern>
                                     <shadedPattern>${shadeBase}.com.fasterxml.jackson</shadedPattern>
+                                </relocation>
+                                <relocation>
+                                    <pattern>com.codahale.metrics</pattern>
+                                    <shadedPattern>${shadeBase}.com.codahale.metrics</shadedPattern>
                                 </relocation>
                                 <relocation>
                                     <pattern>org.codehaus.jackson</pattern>
